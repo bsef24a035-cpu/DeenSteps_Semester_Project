@@ -1,0 +1,730 @@
+[
+  {
+    "id": "quran-1-1",
+    "category": "quran",
+    "surahNumber": 1,
+    "surahName": "Al-Fatihah",
+    "surahNameUrdu": "الفاتحہ",
+    "ayahNumber": 1,
+    "reference": "Quran 1:1",
+    "title": "Beginning in Allah’s name",
+    "description": "Surah Al-Fatihah · Ayah 1",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+    "translation": {
+      "en": {
+        "text": "In the name of Allah, the All-Merciful, the Especially Merciful.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-fatihah/1"
+      },
+      "ur": {
+        "text": "اللہ کے نام سے، جو بہت مہربان، نہایت رحم کرنے والا ہے۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-fatihah/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "Ibn Kathir discusses beginning appropriate actions with Allah’s name and explains the two names that express His mercy.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 1:1.",
+        "sourceUrl": "https://quran.com/al-fatihah/1/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "ابن کثیر مناسب کاموں کی ابتدا اللہ کے نام سے کرنے کا ذکر کرتے ہیں اور رحمت پر دلالت کرنے والے ان دو ناموں کی وضاحت کرتے ہیں۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 1:1۔",
+        "sourceUrl": "https://quran.com/al-fatihah/1/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-fatihah/1",
+    "quizId": "quiz-quran-1-1",
+    "question": {
+      "id": "question-quran-1-1",
+      "prompt": "What does the Basmalah teach us to begin with?",
+      "options": [
+        "Allah’s name",
+        "A person’s name",
+        "The name of a place",
+        "A number"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Ibn Kathir discusses beginning appropriate actions with Allah’s name and explains the two names that express His mercy."
+    }
+  },
+  {
+    "id": "quran-1-2",
+    "category": "quran",
+    "surahNumber": 1,
+    "surahName": "Al-Fatihah",
+    "surahNameUrdu": "الفاتحہ",
+    "ayahNumber": 2,
+    "reference": "Quran 1:2",
+    "title": "Praise and gratitude",
+    "description": "Surah Al-Fatihah · Ayah 2",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+    "translation": {
+      "en": {
+        "text": "Every kind of praise belongs to Allah, the Lord of all creation.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-fatihah/2"
+      },
+      "ur": {
+        "text": "ہر طرح کی حمد اللہ کے لیے ہے، جو تمام جہانوں کا پروردگار ہے۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-fatihah/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "The commentary explains that hamd includes praise and appreciation, and that Allah is the Lord of everything He created.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 1:2.",
+        "sourceUrl": "https://quran.com/al-fatihah/2/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "تفسیر میں حمد کے مفہوم میں تعریف اور شکر کی وضاحت کی گئی ہے۔ اللہ اپنی تمام مخلوقات کا رب ہے۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 1:2۔",
+        "sourceUrl": "https://quran.com/al-fatihah/2/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-fatihah/2",
+    "quizId": "quiz-quran-1-2",
+    "question": {
+      "id": "question-quran-1-2",
+      "prompt": "Who deserves all praise according to this ayah?",
+      "options": [
+        "Only rulers",
+        "Allah",
+        "Only wealthy people",
+        "Only teachers"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "The commentary explains that hamd includes praise and appreciation, and that Allah is the Lord of everything He created."
+    }
+  },
+  {
+    "id": "quran-1-3",
+    "category": "quran",
+    "surahNumber": 1,
+    "surahName": "Al-Fatihah",
+    "surahNameUrdu": "الفاتحہ",
+    "ayahNumber": 3,
+    "reference": "Quran 1:3",
+    "title": "Allah’s mercy",
+    "description": "Surah Al-Fatihah · Ayah 3",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+    "translation": {
+      "en": {
+        "text": "The All-Merciful, the Especially Merciful.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-fatihah/3"
+      },
+      "ur": {
+        "text": "بہت مہربان، نہایت رحم کرنے والا۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-fatihah/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "Mentioning Allah’s mercy after His lordship gives the worshipper encouragement and hope alongside awareness of His authority.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 1:3.",
+        "sourceUrl": "https://quran.com/al-fatihah/3/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "اللہ کی ربوبیت کے ذکر کے بعد اس کی رحمت کا بیان بندے کو اس کی عظمت کے احساس کے ساتھ امید بھی دلاتا ہے۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 1:3۔",
+        "sourceUrl": "https://quran.com/al-fatihah/3/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-fatihah/3",
+    "quizId": "quiz-quran-1-3",
+    "question": {
+      "id": "question-quran-1-3",
+      "prompt": "Which attribute is emphasized?",
+      "options": [
+        "Wealth",
+        "Physical strength",
+        "Mercy",
+        "Human ancestry"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Mentioning Allah’s mercy after His lordship gives the worshipper encouragement and hope alongside awareness of His authority."
+    }
+  },
+  {
+    "id": "quran-1-4",
+    "category": "quran",
+    "surahNumber": 1,
+    "surahName": "Al-Fatihah",
+    "surahNameUrdu": "الفاتحہ",
+    "ayahNumber": 4,
+    "reference": "Quran 1:4",
+    "title": "The Day of Judgment",
+    "description": "Surah Al-Fatihah · Ayah 4",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+    "translation": {
+      "en": {
+        "text": "The Master of the Day of Recompense.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-fatihah/4"
+      },
+      "ur": {
+        "text": "جزا و سزا کے دن کا مالک۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-fatihah/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "Ibn Kathir explains the Day of Recompense as the day on which Allah accounts for people’s deeds. His sovereignty is absolute.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 1:4.",
+        "sourceUrl": "https://quran.com/al-fatihah/4/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "ابن کثیر یوم الدین کو حساب اور جزا کا دن بتاتے ہیں، جس میں اعمال کا حساب ہوگا۔ حقیقی بادشاہی اللہ ہی کی ہے۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 1:4۔",
+        "sourceUrl": "https://quran.com/al-fatihah/4/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-fatihah/4",
+    "quizId": "quiz-quran-1-4",
+    "question": {
+      "id": "question-quran-1-4",
+      "prompt": "What does Yawm al-Din refer to?",
+      "options": [
+        "A market day",
+        "A weekly holiday",
+        "A season",
+        "The Day of Recompense"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Ibn Kathir explains the Day of Recompense as the day on which Allah accounts for people’s deeds. His sovereignty is absolute."
+    }
+  },
+  {
+    "id": "quran-1-5",
+    "category": "quran",
+    "surahNumber": 1,
+    "surahName": "Al-Fatihah",
+    "surahNameUrdu": "الفاتحہ",
+    "ayahNumber": 5,
+    "reference": "Quran 1:5",
+    "title": "Worship and reliance",
+    "description": "Surah Al-Fatihah · Ayah 5",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+    "translation": {
+      "en": {
+        "text": "It is You alone whom we worship, and You alone whose aid we seek.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-fatihah/5"
+      },
+      "ur": {
+        "text": "ہم صرف تیری عبادت کرتے ہیں اور صرف تجھی سے مدد چاہتے ہیں۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-fatihah/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "This verse expresses devotion to Allah alone and reliance upon Him. Ibn Kathir notes the change to addressing Allah directly after praising Him.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 1:5.",
+        "sourceUrl": "https://quran.com/al-fatihah/5/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "یہ آیت اللہ کے لیے عبادت کو خاص کرنے اور اسی پر بھروسا کرنے کا بیان ہے۔ ابن کثیر حمد کے بعد اللہ سے براہ راست خطاب کی طرف توجہ دلاتے ہیں۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 1:5۔",
+        "sourceUrl": "https://quran.com/al-fatihah/5/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-fatihah/5",
+    "quizId": "quiz-quran-1-5",
+    "question": {
+      "id": "question-quran-1-5",
+      "prompt": "To whom is worship directed in this ayah?",
+      "options": [
+        "Allah alone",
+        "Several deities",
+        "The stars",
+        "A human ruler"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "This verse expresses devotion to Allah alone and reliance upon Him. Ibn Kathir notes the change to addressing Allah directly after praising Him."
+    }
+  },
+  {
+    "id": "quran-1-6",
+    "category": "quran",
+    "surahNumber": 1,
+    "surahName": "Al-Fatihah",
+    "surahNameUrdu": "الفاتحہ",
+    "ayahNumber": 6,
+    "reference": "Quran 1:6",
+    "title": "Asking for guidance",
+    "description": "Surah Al-Fatihah · Ayah 6",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+    "translation": {
+      "en": {
+        "text": "Lead us on the straight path.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-fatihah/6"
+      },
+      "ur": {
+        "text": "ہمیں سیدھی راہ کی ہدایت عطا فرما۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-fatihah/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "Guidance means being directed toward what is right and granted success in following it. This supplication asks Allah for the straight way.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 1:6.",
+        "sourceUrl": "https://quran.com/al-fatihah/6/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "ہدایت کا مفہوم درست راستہ دکھانا اور اس پر چلنے کی توفیق دینا ہے۔ اس دعا میں اللہ سے سیدھی راہ مانگی جاتی ہے۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 1:6۔",
+        "sourceUrl": "https://quran.com/al-fatihah/6/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-fatihah/6",
+    "quizId": "quiz-quran-1-6",
+    "question": {
+      "id": "question-quran-1-6",
+      "prompt": "What is requested in this ayah?",
+      "options": [
+        "A long journey",
+        "Guidance to the straight path",
+        "Material luxury",
+        "A particular trade"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "Guidance means being directed toward what is right and granted success in following it. This supplication asks Allah for the straight way."
+    }
+  },
+  {
+    "id": "quran-1-7",
+    "category": "quran",
+    "surahNumber": 1,
+    "surahName": "Al-Fatihah",
+    "surahNameUrdu": "الفاتحہ",
+    "ayahNumber": 7,
+    "reference": "Quran 1:7",
+    "title": "The path of the blessed",
+    "description": "Surah Al-Fatihah · Ayah 7",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+    "translation": {
+      "en": {
+        "text": "The way of those whom You have favoured, not of those who incurred wrath, nor of those who went astray.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-fatihah/7"
+      },
+      "ur": {
+        "text": "ان لوگوں کی راہ جن پر تو نے انعام کیا، نہ ان کی جن پر غضب ہوا، اور نہ گمراہوں کی۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-fatihah/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "Ibn Kathir connects the favoured people with Quran 4:69–70 and emphasizes knowing the truth and acting upon it rather than turning away from guidance.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 1:7.",
+        "sourceUrl": "https://quran.com/al-fatihah/7/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "ابن کثیر انعام یافتہ لوگوں کا تعلق سورۃ النساء ۴:۶۹–۷۰ سے بیان کرتے ہیں اور حق کو جاننے، اس پر عمل کرنے اور گمراہی سے بچنے کی اہمیت واضح کرتے ہیں۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 1:7۔",
+        "sourceUrl": "https://quran.com/al-fatihah/7/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-fatihah/7",
+    "quizId": "quiz-quran-1-7",
+    "question": {
+      "id": "question-quran-1-7",
+      "prompt": "Which path is requested?",
+      "options": [
+        "The path of deliberate wrongdoing",
+        "The path of misguidance",
+        "The path of those Allah has favoured",
+        "Any path without distinction"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Ibn Kathir connects the favoured people with Quran 4:69–70 and emphasizes knowing the truth and acting upon it rather than turning away from guidance."
+    }
+  },
+  {
+    "id": "quran-112-1",
+    "category": "quran",
+    "surahNumber": 112,
+    "surahName": "Al-Ikhlas",
+    "surahNameUrdu": "الإخلاص",
+    "ayahNumber": 1,
+    "reference": "Quran 112:1",
+    "title": "The oneness of Allah",
+    "description": "Surah Al-Ikhlas · Ayah 1",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+    "translation": {
+      "en": {
+        "text": "Say: He is Allah, the One.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-ikhlas/1"
+      },
+      "ur": {
+        "text": "کہہ دیجیے: وہ اللہ ایک ہے۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-ikhlas/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "The commentary explains Al-Ahad as affirming Allah’s unique oneness: He has no partner, rival or equal.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 112:1.",
+        "sourceUrl": "https://quran.com/al-ikhlas/1/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "تفسیر میں الاحد سے اللہ کی یکتائی مراد ہے۔ اس کا کوئی شریک، مد مقابل یا برابر نہیں۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 112:1۔",
+        "sourceUrl": "https://quran.com/al-ikhlas/1/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-ikhlas/1",
+    "quizId": "quiz-quran-112-1",
+    "question": {
+      "id": "question-quran-112-1",
+      "prompt": "What does Al-Ahad affirm?",
+      "options": [
+        "Multiple gods",
+        "Human equality of wealth",
+        "A place name",
+        "Allah’s unique oneness"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "The commentary explains Al-Ahad as affirming Allah’s unique oneness: He has no partner, rival or equal."
+    }
+  },
+  {
+    "id": "quran-112-2",
+    "category": "quran",
+    "surahNumber": 112,
+    "surahName": "Al-Ikhlas",
+    "surahNameUrdu": "الإخلاص",
+    "ayahNumber": 2,
+    "reference": "Quran 112:2",
+    "title": "Allah, As-Samad",
+    "description": "Surah Al-Ikhlas · Ayah 2",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "ٱللَّهُ ٱلصَّمَدُ",
+    "translation": {
+      "en": {
+        "text": "Allah, the One on whom all depend.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-ikhlas/2"
+      },
+      "ur": {
+        "text": "اللہ بے نیاز ہے، سب اسی کے محتاج ہیں۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-ikhlas/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "Ibn Kathir reports explanations of As-Samad that describe the Lord to whom creation turns for its needs, perfect in His attributes.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 112:2.",
+        "sourceUrl": "https://quran.com/al-ikhlas/2/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "ابن کثیر الصمد کی وضاحت میں ایسے رب کا ذکر کرتے ہیں جس کی طرف تمام مخلوقات اپنی حاجات کے لیے رجوع کرتی ہیں اور جو اپنی صفات میں کامل ہے۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 112:2۔",
+        "sourceUrl": "https://quran.com/al-ikhlas/2/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-ikhlas/2",
+    "quizId": "quiz-quran-112-2",
+    "question": {
+      "id": "question-quran-112-2",
+      "prompt": "What is a meaning of As-Samad?",
+      "options": [
+        "The One on whom creation depends",
+        "One who needs creation",
+        "A temporary leader",
+        "A created being"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "Ibn Kathir reports explanations of As-Samad that describe the Lord to whom creation turns for its needs, perfect in His attributes."
+    }
+  },
+  {
+    "id": "quran-112-3",
+    "category": "quran",
+    "surahNumber": 112,
+    "surahName": "Al-Ikhlas",
+    "surahNameUrdu": "الإخلاص",
+    "ayahNumber": 3,
+    "reference": "Quran 112:3",
+    "title": "Beyond ancestry and offspring",
+    "description": "Surah Al-Ikhlas · Ayah 3",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+    "translation": {
+      "en": {
+        "text": "He neither has offspring nor was He begotten.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-ikhlas/3"
+      },
+      "ur": {
+        "text": "نہ اس کی کوئی اولاد ہے اور نہ وہ کسی سے پیدا ہوا۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-ikhlas/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "The verse rejects the attribution of offspring or parentage to Allah; He is not like created beings.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 112:3.",
+        "sourceUrl": "https://quran.com/al-ikhlas/3/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "یہ آیت اللہ کے لیے اولاد یا والدین کی نسبت کی نفی کرتی ہے۔ اللہ مخلوق کی مانند نہیں ہے۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 112:3۔",
+        "sourceUrl": "https://quran.com/al-ikhlas/3/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-ikhlas/3",
+    "quizId": "quiz-quran-112-3",
+    "question": {
+      "id": "question-quran-112-3",
+      "prompt": "What does this ayah deny?",
+      "options": [
+        "Allah’s oneness",
+        "Offspring and parentage for Allah",
+        "Allah’s mercy",
+        "The existence of creation"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "The verse rejects the attribution of offspring or parentage to Allah; He is not like created beings."
+    }
+  },
+  {
+    "id": "quran-112-4",
+    "category": "quran",
+    "surahNumber": 112,
+    "surahName": "Al-Ikhlas",
+    "surahNameUrdu": "الإخلاص",
+    "ayahNumber": 4,
+    "reference": "Quran 112:4",
+    "title": "None comparable to Allah",
+    "description": "Surah Al-Ikhlas · Ayah 4",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+    "translation": {
+      "en": {
+        "text": "And no one is comparable to Him.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-ikhlas/4"
+      },
+      "ur": {
+        "text": "اور کوئی بھی اس کا ہمسر نہیں۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-ikhlas/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "The final verse rules out any equal or counterpart to Allah, completing the surah’s affirmation of His uniqueness.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 112:4.",
+        "sourceUrl": "https://quran.com/al-ikhlas/4/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "آخری آیت اللہ کے کسی بھی ہمسر یا برابر کی نفی کرتی ہے اور اس کی یکتائی کے بیان کو مکمل کرتی ہے۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 112:4۔",
+        "sourceUrl": "https://quran.com/al-ikhlas/4/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-ikhlas/4",
+    "quizId": "quiz-quran-112-4",
+    "question": {
+      "id": "question-quran-112-4",
+      "prompt": "Does anyone equal Allah according to this ayah?",
+      "options": [
+        "Every human",
+        "A ruler",
+        "No one",
+        "A star"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "The final verse rules out any equal or counterpart to Allah, completing the surah’s affirmation of His uniqueness."
+    }
+  },
+  {
+    "id": "quran-103-1",
+    "category": "quran",
+    "surahNumber": 103,
+    "surahName": "Al-Asr",
+    "surahNameUrdu": "العصر",
+    "ayahNumber": 1,
+    "reference": "Quran 103:1",
+    "title": "The importance of time",
+    "description": "Surah Al-Asr · Ayah 1",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "وَٱلْعَصْرِ",
+    "translation": {
+      "en": {
+        "text": "By time.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-asr/1"
+      },
+      "ur": {
+        "text": "زمانے کی قسم۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-asr/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "Ibn Kathir describes Al-Asr as time during which human actions take place, while also mentioning the interpretation of the evening.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 103:1.",
+        "sourceUrl": "https://quran.com/al-asr/1/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "ابن کثیر العصر سے وہ زمانہ مراد لیتے ہیں جس میں انسان کے اعمال ہوتے ہیں، اور عصر کے وقت کی تفسیر کا ذکر بھی کرتے ہیں۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 103:1۔",
+        "sourceUrl": "https://quran.com/al-asr/1/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-asr/1",
+    "quizId": "quiz-quran-103-1",
+    "question": {
+      "id": "question-quran-103-1",
+      "prompt": "By what does the surah open with an oath?",
+      "options": [
+        "The sea",
+        "The mountains",
+        "A city",
+        "Time"
+      ],
+      "correctOptionIndex": 3,
+      "explanation": "Ibn Kathir describes Al-Asr as time during which human actions take place, while also mentioning the interpretation of the evening."
+    }
+  },
+  {
+    "id": "quran-103-2",
+    "category": "quran",
+    "surahNumber": 103,
+    "surahName": "Al-Asr",
+    "surahNameUrdu": "العصر",
+    "ayahNumber": 2,
+    "reference": "Quran 103:2",
+    "title": "Humanity and loss",
+    "description": "Surah Al-Asr · Ayah 2",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ",
+    "translation": {
+      "en": {
+        "text": "Indeed, the human being is in loss.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-asr/2"
+      },
+      "ur": {
+        "text": "بے شک انسان خسارے میں ہے۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-asr/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "The oath introduces a warning that humanity is in loss. The following verse identifies the exception.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 103:2.",
+        "sourceUrl": "https://quran.com/al-asr/2/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "قسم کے بعد انسان کے خسارے میں ہونے کی تنبیہ ہے۔ اگلی آیت میں اس سے مستثنیٰ لوگوں کا بیان ہے۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 103:2۔",
+        "sourceUrl": "https://quran.com/al-asr/2/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-asr/2",
+    "quizId": "quiz-quran-103-2",
+    "question": {
+      "id": "question-quran-103-2",
+      "prompt": "What condition does this ayah describe?",
+      "options": [
+        "Loss",
+        "Automatic success",
+        "Guaranteed wealth",
+        "Endless worldly life"
+      ],
+      "correctOptionIndex": 0,
+      "explanation": "The oath introduces a warning that humanity is in loss. The following verse identifies the exception."
+    }
+  },
+  {
+    "id": "quran-103-3",
+    "category": "quran",
+    "surahNumber": 103,
+    "surahName": "Al-Asr",
+    "surahNameUrdu": "العصر",
+    "ayahNumber": 3,
+    "reference": "Quran 103:3",
+    "title": "Faith, good deeds, truth and patience",
+    "description": "Surah Al-Asr · Ayah 3",
+    "durationMinutes": 5,
+    "difficulty": "Beginner",
+    "arabic": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ وَتَوَاصَوْا۟ بِٱلْحَقِّ وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+    "translation": {
+      "en": {
+        "text": "Except those who believe, do righteous deeds, urge one another to uphold truth, and urge one another to be patient.",
+        "attribution": "Draft English meaning; compare The Clear Quran (Dr. Mustafa Khattab).",
+        "sourceUrl": "https://quran.com/al-asr/3"
+      },
+      "ur": {
+        "text": "سوائے ان کے جو ایمان لائے، نیک اعمال کیے، اور ایک دوسرے کو حق اور صبر کی نصیحت کی۔",
+        "attribution": "ابتدائی اردو مفہوم؛ موازنہ: فتح محمد جالندھری کا ترجمہ۔",
+        "sourceUrl": "https://quran.com/al-asr/translation/ur-fatah-muhammad-jalandhari"
+      }
+    },
+    "tafsir": {
+      "en": {
+        "text": "The commentary describes the exception through faith and righteous conduct, mutual encouragement toward truth and obedience, and patience when facing hardship.",
+        "attribution": "Study summary of Ibn Kathir (Abridged), Quran 103:3.",
+        "sourceUrl": "https://quran.com/al-asr/3/tafsirs/en-tafisr-ibn-kathir"
+      },
+      "ur": {
+        "text": "تفسیر کے مطابق خسارے سے بچنے والوں میں ایمان، نیک عمل، ایک دوسرے کو حق اور اطاعت کی نصیحت، اور مشکلات کے مقابلے میں صبر کی تلقین شامل ہیں۔",
+        "attribution": "تفسیر ابن کثیر کا تعلیمی خلاصہ، القرآن 103:3۔",
+        "sourceUrl": "https://quran.com/al-asr/3/tafsirs/tafseer-ibn-e-kaseer-urdu"
+      }
+    },
+    "arabicSourceUrl": "https://quran.com/al-asr/3",
+    "quizId": "quiz-quran-103-3",
+    "question": {
+      "id": "question-quran-103-3",
+      "prompt": "Which qualities are named as the exception?",
+      "options": [
+        "Wealth and fame alone",
+        "Faith, good deeds, truth and patience",
+        "Isolation and silence",
+        "Strength and status alone"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "The commentary describes the exception through faith and righteous conduct, mutual encouragement toward truth and obedience, and patience when facing hardship."
+    }
+  }
+]
